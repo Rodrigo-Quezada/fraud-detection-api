@@ -44,7 +44,7 @@ Installation
 
 1. Clone repository
 
-git clone https://github.com/your_username/fraud-detection-api.git
+git clone https://github.com/Rodrigo-Quezada/fraud-detection-api
 cd fraud-detection-api
 
 2. Create virtual environment
